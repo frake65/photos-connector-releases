@@ -19,6 +19,7 @@ Voraussetzungen:
 Oder mit [Homebrew](https://brew.sh):
 
 ```sh
+brew trust frake65/tap
 brew install --cask frake65/tap/photos-connector
 ```
 
@@ -42,7 +43,7 @@ Die iPhone-App ist in Vorbereitung für den App Store.
 
 ## English
 
-Photos Connector transfers photos, videos and albums from Apple Photos to your Nextcloud. This repository only holds the notarized builds. Download the latest `Photos-Connector-<version>-macos-universal.zip` from [Releases](https://github.com/frake65/photos-connector-releases/releases/latest), unzip it and move **Photos Connector.app** to **Applications** (macOS 14 or later), or run `brew install --cask frake65/tap/photos-connector`. The Nextcloud server app is in [photos-connector-server](https://github.com/frake65/photos-connector-server).
+Photos Connector transfers photos, videos and albums from Apple Photos to your Nextcloud. This repository only holds the notarized builds. Download the latest `Photos-Connector-<version>-macos-universal.zip` from [Releases](https://github.com/frake65/photos-connector-releases/releases/latest), unzip it and move **Photos Connector.app** to **Applications** (macOS 14 or later), or run `brew trust frake65/tap` and `brew install --cask frake65/tap/photos-connector`. The Nextcloud server app is in [photos-connector-server](https://github.com/frake65/photos-connector-server).
 
 ## Fehler melden / Report issues
 
